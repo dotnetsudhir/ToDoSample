@@ -14,7 +14,7 @@ export class TodoFormComponent {
   }
 
   addToDo(){
-    const toDo = {title: this.title, completed: false};
+    const toDo = {title: this.title, completed: true};
     this.todoService.addTodo(toDo).subscribe(
       () => { console.log('Todo added successfully')
       });
