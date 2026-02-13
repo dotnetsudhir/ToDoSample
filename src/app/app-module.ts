@@ -1,16 +1,25 @@
 import { NgModule, provideBrowserGlobalErrorListeners } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
-
+import { HttpClientModule } from '@angular/common/http';
+// import { FormsModule } from '@angular/forms';
 import { AppRoutingModule } from './app-routing-module';
 import { App } from './app';
+// import { TodoComponent } from './todo-component/todo-component';
+// import { TodoFormComponent } from './todo-form-component/todo-form-component';
+import { TodoModule } from './todo/todo-module';
+
 
 @NgModule({
   declarations: [
-    App
+    App,
   ],
   imports: [
     BrowserModule,
-    AppRoutingModule
+    AppRoutingModule,    
+    HttpClientModule,
+    TodoModule,
+    // FormsModule
+    
   ],
   providers: [
     provideBrowserGlobalErrorListeners()
